@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "808728013149",
+    "project_id": "zara-fashion-41754",
+    "storage_bucket": "zara-fashion-41754.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:808728013149:android:abaf9f9ba9cb45c01560b4",
+        "android_client_info": {
+          "package_name": "com.example.zara_fashion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "808728013149-2hbru9bpkaukt9cbvqek5e1nvfmenvv1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDw1eLBO61mw7GkMHX0nWCrLsi2NCSsb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "808728013149-2hbru9bpkaukt9cbvqek5e1nvfmenvv1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "808728013149-371eflcs9jfvbu483jarqb5b3g1s39re.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.zaraFashion"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

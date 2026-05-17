@@ -1,0 +1,80 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Generated Flutter plugin files
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Dart analysis server
+.analysis-driver/
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+local.properties
+
+# iOS / macOS
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Generated.xcconfig
+ios/Pods/
+ios/.symlinks/
+ios/DerivedData/
+macos/Flutter/ephemeral/
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Pods/
+macos/.symlinks/
+macos/DerivedData/
+
+# Linux / Windows generated output
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Node / web tooling
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment and secrets
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+key.properties
+
+# Firebase local emulator/runtime files
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
